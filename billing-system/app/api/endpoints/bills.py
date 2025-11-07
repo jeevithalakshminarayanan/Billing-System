@@ -8,7 +8,7 @@ from app.services import email_service
 from app.utils.denomination import calculate_denominations
 
 router = APIRouter()
-
+# Endpoint to create a new bill
 @router.post("/", response_model=schemas.Bill)
 async def create_bill(
     bill: schemas.BillCreate,
